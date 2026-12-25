@@ -1,0 +1,44 @@
+{
+  "rewrites": [
+    {
+      "source": "/gift-cards",
+      "destination": "/gift-cards.html"
+    },
+    {
+      "source": "/legal/allergens",
+      "destination": "/legal/allergens.html"
+    },
+    {
+      "source": "/legal/cookies",
+      "destination": "/legal/cookies.html"
+    },
+    {
+      "source": "/legal/privacy",
+      "destination": "/legal/privacy.html"
+    },
+    {
+      "source": "/legal/terms-of-booking",
+      "destination": "/legal/terms-of-booking.html"
+    },
+    {
+      "source": "/menu",
+      "destination": "/menu.html"
+    },
+    {
+      "source": "/private-dining",
+      "destination": "/private-dining.html"
+    },
+    {
+      "source": "/read-me",
+      "destination": "/read-me.html"
+    },
+    {
+      "source": "/reservations",
+      "destination": "/reservations.html"
+    },
+    {
+      "source": "/the-room",
+      "destination": "/the-room.html"
+    }
+  ]
+}

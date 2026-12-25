@@ -1,0 +1,13 @@
+{
+  "/gift-cards": "gift-cards.html",
+  "/": "index.html",
+  "/legal/allergens": "legal/allergens.html",
+  "/legal/cookies": "legal/cookies.html",
+  "/legal/privacy": "legal/privacy.html",
+  "/legal/terms-of-booking": "legal/terms-of-booking.html",
+  "/menu": "menu.html",
+  "/private-dining": "private-dining.html",
+  "/read-me": "read-me.html",
+  "/reservations": "reservations.html",
+  "/the-room": "the-room.html"
+}
